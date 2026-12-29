@@ -99,7 +99,7 @@ class TodoFragment : Fragment() {
         ) { result: Boolean ->
             if (result) {
                 val uri = FileProvider.getUriForFile(this@TodoFragment.activity!!,
-                        "com.example.todolistapp.fileprovider",
+                        "com.example.todopersistanceapp.fileprovider",
                         mPhotoFile!!)
                 this@TodoFragment.activity!!.revokeUriPermission(uri, Intent.FLAG_GRANT_WRITE_URI_PERMISSION)
                 updatePhotoView()
@@ -110,7 +110,7 @@ class TodoFragment : Fragment() {
         mPhotoButton.setOnClickListener {
             if (checkCameraPermission()) {
                 val uri = FileProvider.getUriForFile(activity!!,
-                        "com.example.todolistapp.fileprovider",
+                        "com.example.todopersistanceapp.fileprovider",
                         mPhotoFile!!)
                 todoTakePicture.launch(uri)
             } else {
