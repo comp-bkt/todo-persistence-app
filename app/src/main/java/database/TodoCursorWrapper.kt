@@ -2,7 +2,7 @@ package database
 
 import android.database.Cursor
 import android.database.CursorWrapper
-import com.example.todolistapp.Todo
+import com.example.todopersistanceapp.Todo
 import database.TodoDbSchema.TodoTable.Cols
 import java.util.*
 

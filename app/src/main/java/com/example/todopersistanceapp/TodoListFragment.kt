@@ -1,4 +1,4 @@
-package com.example.todolistapp
+package com.example.todopersistanceapp
 
 import android.content.Intent
 import android.os.Bundle
