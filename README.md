@@ -1,10 +1,10 @@
 # todo-persistence-app
 
-This project was originally written in Java - as developing for Android has evolved 
-using Kotlin and Jetpack Compose - this repository now contains 3 branches. The 
-application does the same on each branch - albeit Compose may look different on the UI.
+This project was originally written in Java - as developing for Android has evolved using Kotlin 
+and Jetpack Compose - this repository now contains 4 branches. The application does the same on 
+each branch - albeit Compose may look different on the UI.
 
-All branches compile and target to Android 15 (SDK 35)
+All branches compile and target to Android 17 (SDK 37)
 
 ### main branch
 * kotlin and compose (2nd Draft)
