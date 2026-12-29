@@ -1,4 +1,4 @@
-package com.example.todolistapp.database
+package com.example.todopersistanceapp.database
 
 import android.content.Context
 import androidx.room.Database

@@ -1,9 +1,7 @@
-package com.example.todolistapp.database
+package com.example.todopersistanceapp.database
 
 import androidx.lifecycle.LiveData
-import androidx.lifecycle.MutableLiveData
 import androidx.room.*
-import java.util.*
 
 
 @Dao

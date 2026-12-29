@@ -1,4 +1,4 @@
-package com.example.todolistapp.database
+package com.example.todopersistanceapp.database
 
 import java.util.*
 import androidx.room.ColumnInfo

@@ -1,4 +1,4 @@
-package com.example.todolistapp
+package com.example.todopersistanceapp
 
 import android.content.Context
 import android.content.Intent
@@ -9,8 +9,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
-import com.example.todolistapp.ui.TodoDetails
-import com.example.todolistapp.ui.theme.TodoListAppTheme
+import com.example.todopersistanceapp.ui.TodoDetails
+import com.example.todopersistanceapp.ui.theme.TodoListAppTheme
 import java.util.UUID
 
 class TodoActivity : ComponentActivity()  {

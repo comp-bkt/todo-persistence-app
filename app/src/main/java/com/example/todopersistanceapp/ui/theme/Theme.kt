@@ -1,4 +1,4 @@
-package com.example.todolistapp.ui.theme
+package com.example.todopersistanceapp.ui.theme
 
 import android.app.Activity
 import androidx.compose.foundation.isSystemInDarkTheme

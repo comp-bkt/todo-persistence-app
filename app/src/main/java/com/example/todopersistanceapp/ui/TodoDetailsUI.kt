@@ -1,4 +1,4 @@
-package com.example.todolistapp.ui
+package com.example.todopersistanceapp.ui
 
 import android.Manifest
 import android.app.Activity
@@ -48,9 +48,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import coil.compose.rememberAsyncImagePainter
 import coil.request.ImageRequest
-import com.example.todolistapp.R
-import com.example.todolistapp.database.Todo
-import com.example.todolistapp.ui.theme.TodoListAppTheme
+import com.example.todopersistanceapp.R
+import com.example.todopersistanceapp.database.Todo
+import com.example.todopersistanceapp.ui.theme.TodoListAppTheme
 import java.util.UUID
 
 @Composable
@@ -127,7 +127,7 @@ fun CameraTaker(
         pictureLoaded.value = true
         remember { mutableStateOf (FileProvider.getUriForFile(
             context,
-            "com.example.todolistapp.fileprovider", todoModel.getPhotoFile(todo, context))
+            "com.example.todopersistanceapp.fileprovider", todoModel.getPhotoFile(todo, context))
             )
         }
     }

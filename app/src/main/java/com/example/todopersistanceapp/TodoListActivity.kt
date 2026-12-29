@@ -1,4 +1,4 @@
-package com.example.todolistapp
+package com.example.todopersistanceapp
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -7,8 +7,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
-import com.example.todolistapp.ui.TodoList
-import com.example.todolistapp.ui.theme.TodoListAppTheme
+import com.example.todopersistanceapp.ui.TodoList
+import com.example.todopersistanceapp.ui.theme.TodoListAppTheme
 
 class TodoListActivity : ComponentActivity()  {
     override fun onCreate(savedInstanceState: Bundle?) {

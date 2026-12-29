@@ -1,4 +1,4 @@
-package com.example.todolistapp.ui
+package com.example.todopersistanceapp.ui
 
 import android.app.Application
 import android.content.Context
@@ -9,7 +9,7 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.viewModelScope
-import com.example.todolistapp.database.Todo
+import com.example.todopersistanceapp.database.Todo
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.UUID

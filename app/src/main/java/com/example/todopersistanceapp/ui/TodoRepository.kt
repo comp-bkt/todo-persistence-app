@@ -1,10 +1,10 @@
-package com.example.todolistapp.ui
+package com.example.todopersistanceapp.ui
 
 import android.app.Application
 import androidx.lifecycle.LiveData
-import com.example.todolistapp.database.AppDatabase
-import com.example.todolistapp.database.Todo
-import com.example.todolistapp.database.TodoDao
+import com.example.todopersistanceapp.database.AppDatabase
+import com.example.todopersistanceapp.database.Todo
+import com.example.todopersistanceapp.database.TodoDao
 import java.util.UUID
 
 public class TodoRepository private constructor (application: Application)  {

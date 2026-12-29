@@ -1,4 +1,4 @@
-package com.example.todolistapp;
+package com.example.todopersistanceapp;
 
 import android.content.Context;
 import androidx.test.platform.app.InstrumentationRegistry;
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
 
-        assertEquals("com.example.todolistapp", appContext.getPackageName());
+        assertEquals("com.example.todopersistanceapp", appContext.getPackageName());
     }
 }

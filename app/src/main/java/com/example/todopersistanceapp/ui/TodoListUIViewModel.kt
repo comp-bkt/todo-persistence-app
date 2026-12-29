@@ -1,10 +1,10 @@
-package com.example.todolistapp.ui
+package com.example.todopersistanceapp.ui
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.viewModelScope
-import com.example.todolistapp.database.Todo
+import com.example.todopersistanceapp.database.Todo
 import kotlinx.coroutines.launch
 
 class TodoListUIViewModel(application:Application) : AndroidViewModel(application) {

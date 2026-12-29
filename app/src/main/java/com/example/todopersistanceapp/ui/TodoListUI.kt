@@ -1,4 +1,4 @@
-package com.example.todolistapp.ui
+package com.example.todopersistanceapp.ui
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -30,10 +30,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.todolistapp.R
-import com.example.todolistapp.TodoActivity
-import com.example.todolistapp.database.Todo
-import com.example.todolistapp.ui.theme.TodoListAppTheme
+import com.example.todopersistanceapp.R
+import com.example.todopersistanceapp.TodoActivity
+import com.example.todopersistanceapp.database.Todo
+import com.example.todopersistanceapp.ui.theme.TodoListAppTheme
 
 
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
