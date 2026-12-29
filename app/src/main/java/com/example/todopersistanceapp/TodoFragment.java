@@ -151,7 +151,7 @@ public class TodoFragment extends Fragment {
                 result -> {
                     if (result) {
                         Uri uri = FileProvider.getUriForFile(TodoFragment.this.getActivity(),
-                                "com.example.todolistapp.fileprovider",
+                                "com.example.todopersistanceapp.fileprovider",
                                 mPhotoFile);
 
                         TodoFragment.this.getActivity().revokeUriPermission(uri, Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
@@ -171,7 +171,7 @@ public class TodoFragment extends Fragment {
 
                 if(checkCameraPermission()) {
                     Uri uri = FileProvider.getUriForFile(getActivity(),
-                            "com.example.todolistapp.fileprovider",
+                            "com.example.todopersistanceapp.fileprovider",
                             mPhotoFile);
 
                     todoTakePicture.launch(uri);
