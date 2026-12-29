@@ -1,8 +1,6 @@
-package com.example.todolistapp
+package com.example.todopersistanceapp
 
-import android.content.ContentValues
 import android.content.Context
-import android.database.sqlite.SQLiteDatabase
 import database.*
 import java.io.File
 import java.util.*

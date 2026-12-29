@@ -25,7 +25,7 @@
         </activity>
 
         <provider
-            android:authorities="com.example.todolistapp.fileprovider"
+            android:authorities="com.example.todopersistanceapp.fileprovider"
             android:name="androidx.core.content.FileProvider"
             android:exported="false"
             android:grantUriPermissions="true">

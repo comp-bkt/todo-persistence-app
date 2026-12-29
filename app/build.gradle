@@ -21,7 +21,7 @@ android {
 
     kotlin { jvmToolchain(21) }
 
-    namespace 'com.example.todolistapp'
+    namespace 'com.example.todopersistanceapp'
 }
 
 dependencies {
