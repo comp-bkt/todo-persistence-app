@@ -3,7 +3,7 @@ package database;
 import android.database.Cursor;
 import android.database.CursorWrapper;
 
-import com.example.todolistapp.Todo;
+import com.example.todopersistanceapp.Todo;
 
 import java.util.Date;
 import java.util.UUID;

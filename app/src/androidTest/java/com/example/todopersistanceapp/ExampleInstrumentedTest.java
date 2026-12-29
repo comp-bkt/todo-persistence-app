@@ -1,4 +1,4 @@
-package com.example.todolistapp;
+package com.example.todopersistanceapp;
 
 import android.content.Context;
 import androidx.test.platform.app.InstrumentationRegistry;

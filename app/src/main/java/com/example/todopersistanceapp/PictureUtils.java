@@ -1,4 +1,4 @@
-package com.example.todolistapp;
+package com.example.todopersistanceapp;
 
 import android.app.Activity;
 import android.graphics.Bitmap;
